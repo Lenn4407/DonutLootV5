@@ -1,0 +1,10 @@
+{
+  "name": "donutloot",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@vercel/functions": "^3.9.5",
+    "@supabase/supabase-js": "^2.39.0",
+    "cookie": "^0.6.0"
+  }
+}

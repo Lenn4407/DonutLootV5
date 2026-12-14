@@ -1,0 +1,14 @@
+{
+  "rewrites": [
+    { "source": "/profile/:file", "destination": "/assets/profile/:file" },
+    { "source": "/packs", "destination": "/packs.html" },
+    { "source": "/battles", "destination": "/battles.html" },
+    { "source": "/slots", "destination": "/slots.html" },
+    { "source": "/rewards", "destination": "/rewards.html" },
+    { "source": "/leaderboard", "destination": "/leaderboard.html" },
+    { "source": "/affiliates", "destination": "/affiliates.html" },
+    { "source": "/tos", "destination": "/tos.html" },
+    { "source": "/privacy", "destination": "/privacy.html" },
+    { "source": "/aml", "destination": "/aml.html" }
+  ]
+}

@@ -1,0 +1,34 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="336" height="289" viewBox="0 0 336 289" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="bronzePattern">
+<mask id="mask0_0_1055" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="336" height="289">
+<rect id="bronzeMask" width="336" height="289" rx="6" fill="url(#paint0_linear_0_1055)"/>
+</mask>
+<g mask="url(#mask0_0_1055)">
+<g id="Vector">
+<path d="M17.0757 -161.807L28.0466 -155.215L-421.015 587.834L-431.985 581.243L17.0757 -161.807Z" fill="black" fill-opacity="0.08"/>
+<path d="M58.2899 -172.933L69.2608 -166.342L-379.8 576.707L-390.771 570.116L58.2899 -172.933Z" fill="black" fill-opacity="0.08"/>
+<path d="M99.5041 -184.06L110.475 -177.469L-338.586 565.581L-349.557 558.989L99.5041 -184.06Z" fill="black" fill-opacity="0.08"/>
+<path d="M140.718 -195.186L151.689 -188.595L-297.372 554.454L-308.343 547.863L140.718 -195.186Z" fill="black" fill-opacity="0.08"/>
+<path d="M181.932 -206.313L192.903 -199.722L-256.158 543.328L-267.129 536.736L181.932 -206.313Z" fill="black" fill-opacity="0.08"/>
+<path d="M223.146 -217.44L234.117 -210.849L-214.944 532.2L-225.915 525.609L223.146 -217.44Z" fill="black" fill-opacity="0.08"/>
+<path d="M264.361 -228.567L275.331 -221.976L-173.73 521.074L-184.701 514.482L264.361 -228.567Z" fill="black" fill-opacity="0.08"/>
+<path d="M305.575 -239.694L316.546 -233.102L-132.516 509.947L-143.487 503.356L305.575 -239.694Z" fill="black" fill-opacity="0.08"/>
+<path d="M346.789 -250.82L357.76 -244.229L-91.3015 498.82L-102.272 492.229L346.789 -250.82Z" fill="black" fill-opacity="0.08"/>
+<path d="M388.003 -261.947L398.974 -255.356L-50.0873 487.694L-61.0582 481.102L388.003 -261.947Z" fill="black" fill-opacity="0.08"/>
+<path d="M429.217 -273.073L440.188 -266.482L-8.87311 476.567L-19.844 469.976L429.217 -273.073Z" fill="black" fill-opacity="0.08"/>
+<path d="M470.431 -284.2L481.402 -277.609L32.3411 465.441L21.3702 458.849L470.431 -284.2Z" fill="black" fill-opacity="0.08"/>
+<path d="M511.645 -295.327L522.616 -288.736L73.555 454.313L62.5841 447.722L511.645 -295.327Z" fill="black" fill-opacity="0.08"/>
+<path d="M552.86 -306.453L563.831 -299.862L114.769 443.187L103.798 436.596L552.86 -306.453Z" fill="black" fill-opacity="0.08"/>
+<path d="M594.074 -317.58L605.045 -310.989L155.984 432.061L145.013 425.469L594.074 -317.58Z" fill="black" fill-opacity="0.08"/>
+<path d="M635.288 -328.707L646.259 -322.116L197.198 420.933L186.227 414.342L635.288 -328.707Z" fill="black" fill-opacity="0.08"/>
+<path d="M676.502 -339.834L687.473 -333.242L238.412 409.807L227.441 403.216L676.502 -339.834Z" fill="black" fill-opacity="0.08"/>
+</g>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_1055" x1="0" y1="0" x2="336" y2="0" gradientUnits="userSpaceOnUse">
+<stop stop-color="#4B69FF"/>
+<stop offset="1" stop-color="#8846FF"/>
+</linearGradient>
+</defs>
+</svg>

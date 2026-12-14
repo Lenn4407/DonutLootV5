@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>donutloot.xyz — Down for Maintenance</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="/assets/main/logo-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --brand-rgb: 138, 92, 246;
+    --brand: #8A5CF6;
+    --text-muted: #C4BEDA;
+  }
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow: hidden;
+    overscroll-behavior: none;
+    background-color: #100d1a;
+    font-family: 'Montserrat', sans-serif;
+    color: #fff;
+  }
+  .wrap {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 24px;
+    background-color: #100d1a;
+    background-image: radial-gradient(circle at 50% 0%, rgba(var(--brand-rgb), 0.18), transparent 60%);
+  }
+  img.logo {
+    width: 56px;
+    height: 56px;
+    margin-bottom: 24px;
+  }
+  h1 {
+    font-size: 26px;
+    font-weight: 700;
+    margin: 0 0 12px;
+  }
+  p {
+    max-width: 420px;
+    color: var(--text-muted);
+    font-size: 15px;
+    line-height: 1.5;
+    margin: 0 0 28px;
+  }
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    border-radius: 999px;
+    background: rgba(var(--brand-rgb), 0.12);
+    color: var(--brand);
+    font-size: 13px;
+    font-weight: 600;
+  }
+  .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--brand);
+    animation: pulse 1.4s ease-in-out infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.3; }
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <img class="logo" src="/assets/main/logo-mark.png" alt="donutloot.xyz">
+    <h1>We'll be right back</h1>
+    <p>donutloot.xyz is undergoing scheduled maintenance. Thanks for your patience — check back shortly.</p>
+    <span class="pill"><span class="dot"></span> Maintenance in progress</span>
+  </div>
+</body>
+</html>
